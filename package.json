@@ -92,7 +92,7 @@
     "@types/lodash": "^4.17.25",
     "@types/node": "^26.4.0",
     "@types/react": "~19.2.18",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "babel-jest": "^29.7.0",
     "cheerio": "^1.1.2",
     "dependency-cruiser": "^17.3.6",
